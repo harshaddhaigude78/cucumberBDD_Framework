@@ -194,7 +194,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Harshad**
+- GitHub: [harshaddhaigude78](https://github.com/harshaddhaigude78)
 - LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
 - Email: your.email@example.com
 
